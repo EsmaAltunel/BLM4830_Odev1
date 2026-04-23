@@ -1,0 +1,87 @@
+[0.017s] Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_node': AMENT_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/esma/Desktop/odev1/turtlebot4/turtlebot4_node -DCMAKE_INSTALL_PREFIX=/home/esma/Desktop/odev1/install/turtlebot4_node
+[0.100s] -- The C compiler identification is GNU 13.3.0
+[0.201s] -- The CXX compiler identification is GNU 13.3.0
+[0.231s] -- Detecting C compiler ABI info
+[0.388s] -- Detecting C compiler ABI info - done
+[0.409s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.410s] -- Detecting C compile features
+[0.410s] -- Detecting C compile features - done
+[0.426s] -- Detecting CXX compiler ABI info
+[0.607s] -- Detecting CXX compiler ABI info - done
+[0.624s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.624s] -- Detecting CXX compile features
+[0.625s] -- Detecting CXX compile features - done
+[0.631s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.923s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.159s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.264s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.291s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.324s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.358s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.503s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.509s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.651s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.689s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.732s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.867s] -- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[1.948s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.975s] -- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+[2.013s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.086s] -- Found irobot_create_msgs: 3.0.0 (/opt/ros/jazzy/share/irobot_create_msgs/cmake)
+[2.140s] -- Found turtlebot4_msgs: 2.1.1 (/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/cmake)
+[2.169s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.366s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.367s] -- Configured cppcheck include dirs: /home/esma/Desktop/odev1/turtlebot4/turtlebot4_node/include
+[2.367s] -- Configured cppcheck exclude dirs and/or files: 
+[2.369s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.369s] -- Configured cpplint exclude dirs and/or files: 
+[2.370s] -- Added test 'lint_cmake' to check CMake code style
+[2.372s] -- Added test 'uncrustify' to check C / C++ code style
+[2.372s] -- Configured uncrustify additional arguments: 
+[2.373s] -- Added test 'xmllint' to check XML markup files
+[2.377s] -- Configuring done (2.3s)
+[2.405s] -- Generating done (0.0s)
+[2.413s] -- Build files have been written to: /home/esma/Desktop/odev1/build/turtlebot4_node
+[2.429s] Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_node' returned '0': AMENT_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/esma/Desktop/odev1/turtlebot4/turtlebot4_node -DCMAKE_INSTALL_PREFIX=/home/esma/Desktop/odev1/install/turtlebot4_node
+[2.431s] Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_node': AMENT_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_node -- -j12 -l12
+[2.515s] [ 12%] [32mBuilding CXX object CMakeFiles/turtlebot4_node_lib.dir/src/main.cpp.o[0m
+[2.517s] [ 25%] [32mBuilding CXX object CMakeFiles/turtlebot4_node_lib.dir/src/leds.cpp.o[0m
+[2.519s] [ 37%] [32mBuilding CXX object CMakeFiles/turtlebot4_node_lib.dir/src/turtlebot4.cpp.o[0m
+[2.520s] [ 62%] [32mBuilding CXX object CMakeFiles/turtlebot4_node_lib.dir/src/display.cpp.o[0m
+[2.520s] [ 62%] [32mBuilding CXX object CMakeFiles/turtlebot4_node_lib.dir/src/buttons.cpp.o[0m
+[34.220s] [ 75%] [32m[1mLinking CXX static library libturtlebot4_node_lib.a[0m
+[34.921s] [ 75%] Built target turtlebot4_node_lib
+[34.953s] [ 87%] [32mBuilding CXX object CMakeFiles/turtlebot4_node.dir/src/main.cpp.o[0m
+[40.964s] [100%] [32m[1mLinking CXX executable turtlebot4_node[0m
+[43.499s] [100%] Built target turtlebot4_node
+[43.517s] Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_node' returned '0': AMENT_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_node -- -j12 -l12
+[43.519s] Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_node': AMENT_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_node
+[43.531s] -- Install configuration: ""
+[43.531s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/lib/turtlebot4_node/turtlebot4_node
+[43.556s] -- Set non-toolchain portion of runtime path of "/home/esma/Desktop/odev1/install/turtlebot4_node/lib/turtlebot4_node/turtlebot4_node" to ""
+[43.556s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/include
+[43.556s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/include/turtlebot4_node
+[43.557s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/include/turtlebot4_node/turtlebot4.hpp
+[43.557s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/include/turtlebot4_node/display.hpp
+[43.557s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/include/turtlebot4_node/service.hpp
+[43.557s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/include/turtlebot4_node/leds.hpp
+[43.558s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/include/turtlebot4_node/buttons.hpp
+[43.558s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/include/turtlebot4_node/action.hpp
+[43.558s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/include/turtlebot4_node/utils.hpp
+[43.558s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/ament_index/resource_index/package_run_dependencies/turtlebot4_node
+[43.558s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/ament_index/resource_index/parent_prefix_path/turtlebot4_node
+[43.558s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/environment/ament_prefix_path.sh
+[43.559s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/environment/ament_prefix_path.dsv
+[43.559s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/environment/path.sh
+[43.559s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/environment/path.dsv
+[43.559s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/local_setup.bash
+[43.559s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/local_setup.sh
+[43.559s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/local_setup.zsh
+[43.559s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/local_setup.dsv
+[43.560s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/package.dsv
+[43.560s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/ament_index/resource_index/packages/turtlebot4_node
+[43.560s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/cmake/ament_cmake_export_include_directories-extras.cmake
+[43.560s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/cmake/turtlebot4_nodeConfig.cmake
+[43.560s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/cmake/turtlebot4_nodeConfig-version.cmake
+[43.561s] -- Installing: /home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/package.xml
+[43.562s] Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_node' returned '0': AMENT_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_node

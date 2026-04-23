@@ -1,0 +1,57 @@
+[ 50%] Built target trajectory
+[ 75%] [32mBuilding CXX object CMakeFiles/auto.dir/src/auto.cpp.o[0m
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:96:1:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+   96 | [01;31m[Kif[m[K (dist_right < side_critical) {
+      | [01;31m[K^~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:102:1:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kelse[m[K’
+  102 | [01;31m[Kelse[m[K if (dist_left < side_critical) {
+      | [01;31m[K^~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:108:1:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kelse[m[K’
+  108 | [01;31m[Kelse[m[K if (dist_front < safe_f) {
+      | [01;31m[K^~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:120:1:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kelse[m[K’
+  120 | [01;31m[Kelse[m[K {
+      | [01;31m[K^~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:131:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_pub_[m[K’ does not name a type
+  131 | [01;31m[Kcmd_pub_[m[K->publish(cmd);
+      | [01;31m[K^~~~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:[m[K In constructor ‘[01m[KMAN1::[01;32m[KMAN1[m[K()[m[K’:
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:44:14:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KMAN1[m[K’ does not have any field named ‘[01m[Kpid_[m[K’
+   44 |              [01;31m[Kpid_[m[K(0.5, 0.0, 1.2, -0.4, 0.4)
+      |              [01;31m[K^~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:46:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_pub_[m[K’ was not declared in this scope
+   46 |         [01;31m[Kcmd_pub_[m[K = this->create_publisher<geometry_msgs::msg::TwistStamped>("/turtlebot4/diffdrive_controller/cmd_vel", 10);
+      |         [01;31m[K^~~~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:47:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kscan_sub_[m[K’ was not declared in this scope
+   47 |         [01;31m[Kscan_sub_[m[K = this->create_subscription<sensor_msgs::msg::LaserScan>("/scan", 10, std::bind(&MAN1::scanCallback, this, std::placeholders::_1));
+      |         [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:47:106:[m[K [01;31m[Kerror: [m[K‘[01m[KscanCallback[m[K’ is not a member of ‘[01m[KMAN1[m[K’
+   47 | <sensor_msgs::msg::LaserScan>("/scan", 10, std::bind(&MAN1::[01;31m[KscanCallback[m[K, this, std::placeholders::_1));
+      |                                                             [01;31m[K^~~~~~~~~~~~[m[K
+
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:49:9:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_time_[m[K’ was not declared in this scope
+   49 |         [01;31m[Klast_time_[m[K = this->now();
+      |         [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:[m[K At global scope:
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:141:5:[m[K [01;31m[Kerror: [m[Kspecializing member ‘[01m[Krclcpp::Publisher<geometry_msgs::msg::TwistStamped_<std::allocator<void> >, std::allocator<void> >::SharedPtr[m[K’ requires ‘[01m[Ktemplate<>[m[K’ syntax
+  141 |     [01;31m[Krclcpp[m[K::Publisher<geometry_msgs::msg::TwistStamped>::SharedPtr cmd_pub_;
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:144:19:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KPIDController::PIDController()[m[K’
+  144 |     PIDController [01;31m[Kpid_[m[K;
+      |                   [01;31m[K^~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:14:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KPIDController::[01;32m[KPIDController[m[K(double, double, double, double, double)[m[K’
+   14 |     [01;36m[KPIDController[m[K(double p, double i, double d, double mn, double mx)
+      |     [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:14:5:[m[K [01;36m[Knote: [m[K  candidate expects 5 arguments, 0 provided
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:11:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr PIDController::[01;32m[KPIDController[m[K(const PIDController&)[m[K’
+   11 | class [01;36m[KPIDController[m[K
+      |       [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:11:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:11:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr PIDController::[01;32m[KPIDController[m[K(PIDController&&)[m[K’
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:11:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:146:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+  146 | [01;31m[K}[m[K;
+      | [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/auto.dir/build.make:76: CMakeFiles/auto.dir/src/auto.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/auto.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

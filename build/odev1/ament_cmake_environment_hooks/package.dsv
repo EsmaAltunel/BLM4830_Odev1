@@ -1,0 +1,4 @@
+source;share/odev1/local_setup.bash
+source;share/odev1/local_setup.dsv
+source;share/odev1/local_setup.sh
+source;share/odev1/local_setup.zsh

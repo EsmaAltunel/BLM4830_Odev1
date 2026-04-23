@@ -1,0 +1,112 @@
+[0.026s] Invoking command in '/home/esma/Desktop/odev1/build/odev1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/odev1 -- -j12 -l12
+[0.090s] [ 50%] Built target trajectory
+[0.094s] [ 75%] [32mBuilding CXX object CMakeFiles/auto.dir/src/auto.cpp.o[0m
+[1.699s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:96:1:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+[1.700s]    96 | [01;31m[Kif[m[K (dist_right < side_critical) {
+[1.700s]       | [01;31m[K^~[m[K
+[1.700s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:102:1:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kelse[m[K’
+[1.700s]   102 | [01;31m[Kelse[m[K if (dist_left < side_critical) {
+[1.700s]       | [01;31m[K^~~~[m[K
+[1.700s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:108:1:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kelse[m[K’
+[1.700s]   108 | [01;31m[Kelse[m[K if (dist_front < safe_f) {
+[1.701s]       | [01;31m[K^~~~[m[K
+[1.701s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:120:1:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kelse[m[K’
+[1.701s]   120 | [01;31m[Kelse[m[K {
+[1.701s]       | [01;31m[K^~~~[m[K
+[1.701s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:131:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_pub_[m[K’ does not name a type
+[1.701s]   131 | [01;31m[Kcmd_pub_[m[K->publish(cmd);
+[1.701s]       | [01;31m[K^~~~~~~~[m[K
+[1.702s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:137:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ after class definition
+[1.702s]   137 | }
+[1.702s]       |  [01;31m[K^[m[K
+[1.702s]       |  [32m[K;[m[K
+[1.702s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:[m[K In constructor ‘[01m[KMAN1::[01;32m[KMAN1[m[K()[m[K’:
+[1.702s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:44:14:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KMAN1[m[K’ does not have any field named ‘[01m[Kpid_[m[K’
+[1.702s]    44 |              [01;31m[Kpid_[m[K(0.5, 0.0, 1.2, -0.4, 0.4)
+[1.702s]       |              [01;31m[K^~~~[m[K
+[1.706s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:46:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_pub_[m[K’ was not declared in this scope
+[1.706s]    46 |         [01;31m[Kcmd_pub_[m[K = this->create_publisher<geometry_msgs::msg::TwistStamped>("/turtlebot4/diffdrive_controller/cmd_vel", 10);
+[1.706s]       |         [01;31m[K^~~~~~~~[m[K
+[1.713s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:47:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kscan_sub_[m[K’ was not declared in this scope
+[1.713s]    47 |         [01;31m[Kscan_sub_[m[K = this->create_subscription<sensor_msgs::msg::LaserScan>("/scan", 10, std::bind(&MAN1::scanCallback, this, std::placeholders::_1));
+[1.713s]       |         [01;31m[K^~~~~~~~~[m[K
+[1.713s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:47:106:[m[K [01;31m[Kerror: [m[K‘[01m[KscanCallback[m[K’ is not a member of ‘[01m[KMAN1[m[K’
+[1.713s]    47 | <sensor_msgs::msg::LaserScan>("/scan", 10, std::bind(&MAN1::[01;31m[KscanCallback[m[K, this, std::placeholders::_1));
+[1.713s]       |                                                             [01;31m[K^~~~~~~~~~~~[m[K
+[1.713s] 
+[1.718s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:49:9:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_time_[m[K’ was not declared in this scope
+[1.718s]    49 |         [01;31m[Klast_time_[m[K = this->now();
+[1.718s]       |         [01;31m[K^~~~~~~~~~[m[K
+[1.719s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K scanCallback[m[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[1.719s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:140:25:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[1.719s]   140 |     auto current_time = [01;31m[Kthis[m[K->now();
+[1.719s]       |                         [01;31m[K^~~~[m[K
+[1.722s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:141:33:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_time_[m[K’ was not declared in this scope
+[1.722s]   141 |     double dt = (current_time - [01;31m[Klast_time_[m[K).seconds();
+[1.723s]       |                                 [01;31m[K^~~~~~~~~~[m[K
+[1.726s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:146:24:[m[K [01;31m[Kerror: [m[K‘[01m[KgetMinRange[m[K’ was not declared in this scope
+[1.726s]   146 |     double dist_left = [01;31m[KgetMinRange[m[K(msg, 0.0);
+[1.726s]       |                        [01;31m[K^~~~~~~~~~~[m[K
+[1.726s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[1.726s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[1.726s]                  from [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:1[m[K:
+[1.726s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:171:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[1.726s]   171 |         RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "Ön kapalı! Sol (%.2f) > Sağ (%.2f). Sola dönülüyor...", dist_left, dist_right);
+[1.726s]       |                     [01;31m[K^~~~[m[K
+[1.726s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:171:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[1.726s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:171:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[1.727s]   171 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "Ön kapalı! Sol (%.2f) > Sağ (%.2f). Sola dönülüyor...", dist_left, dist_right);
+[1.727s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[1.727s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K:
+[1.727s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:171:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[1.727s]   171 |         RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "Ön kapalı! Sol (%.2f) > Sağ (%.2f). Sola dönülüyor...", dist_left, dist_right);
+[1.727s]       |                     [01;31m[K^~~~[m[K
+[1.727s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:171:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[1.727s]   171 |         RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "Ön kapalı! Sol (%.2f) > Sağ (%.2f). Sola dönülüyor...", dist_left, dist_right);
+[1.727s]       |                     [01;31m[K^~~~[m[K
+[1.727s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:174:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[1.727s]   174 |         RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "Ön kapalı! Sağ (%.2f) > Sol (%.2f). Sağa dönülüyor...", dist_right, dist_left);
+[1.727s]       |                     [01;31m[K^~~~[m[K
+[1.727s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:174:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[1.727s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:174:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[1.727s]   174 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "Ön kapalı! Sağ (%.2f) > Sol (%.2f). Sağa dönülüyor...", dist_right, dist_left);
+[1.727s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[1.727s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:174:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[1.727s]   174 |         RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "Ön kapalı! Sağ (%.2f) > Sol (%.2f). Sağa dönülüyor...", dist_right, dist_left);
+[1.727s]       |                     [01;31m[K^~~~[m[K
+[1.727s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:174:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[1.727s]   174 |         RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "Ön kapalı! Sağ (%.2f) > Sol (%.2f). Sağa dönülüyor...", dist_right, dist_left);
+[1.727s]       |                     [01;31m[K^~~~[m[K
+[1.729s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:194:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpid_t[m[K’?
+[1.729s]   194 |     cmd.twist.angular.z = [01;31m[Kpid_[m[K.compute(error, dt);
+[1.729s]       |                           [01;31m[K^~~~[m[K
+[1.729s]       |                           [32m[Kpid_t[m[K
+[1.732s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:197:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_pub_[m[K’ was not declared in this scope
+[1.732s]   197 | [01;31m[Kcmd_pub_[m[K->publish(cmd);
+[1.732s]       | [01;31m[K^~~~~~~~[m[K
+[1.748s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:204:19:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KPIDController::PIDController()[m[K’
+[1.748s]   204 |     PIDController [01;31m[Kpid_[m[K;
+[1.748s]       |                   [01;31m[K^~~~[m[K
+[1.749s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:14:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KPIDController::[01;32m[KPIDController[m[K(double, double, double, double, double)[m[K’
+[1.749s]    14 |     [01;36m[KPIDController[m[K(double p, double i, double d, double mn, double mx)
+[1.749s]       |     [01;36m[K^~~~~~~~~~~~~[m[K
+[1.749s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:14:5:[m[K [01;36m[Knote: [m[K  candidate expects 5 arguments, 0 provided
+[1.749s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:11:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr PIDController::[01;32m[KPIDController[m[K(const PIDController&)[m[K’
+[1.749s]    11 | class [01;36m[KPIDController[m[K
+[1.749s]       |       [01;36m[K^~~~~~~~~~~~~[m[K
+[1.749s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:11:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[1.749s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:11:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr PIDController::[01;32m[KPIDController[m[K(PIDController&&)[m[K’
+[1.750s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:11:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[1.750s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:148:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdist_back[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.750s]   148 |     double [01;35m[Kdist_back[m[K = getMinRange(msg, M_PI / 2.0);
+[1.750s]       |            [01;35m[K^~~~~~~~~[m[K
+[1.750s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:153:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kreal_back[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.750s]   153 |     double [01;35m[Kreal_back[m[K = getMinRange(msg, M_PI);
+[1.750s]       |            [01;35m[K^~~~~~~~~[m[K
+[1.750s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:204:19:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kpid_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.751s]   204 |     PIDController [01;35m[Kpid_[m[K;
+[1.751s]       |                   [01;35m[K^~~~[m[K
+[2.335s] gmake[2]: *** [CMakeFiles/auto.dir/build.make:76: CMakeFiles/auto.dir/src/auto.cpp.o] Error 1
+[2.335s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/auto.dir/all] Error 2
+[2.335s] gmake: *** [Makefile:146: all] Error 2
+[2.337s] Invoked command in '/home/esma/Desktop/odev1/build/odev1' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/odev1 -- -j12 -l12

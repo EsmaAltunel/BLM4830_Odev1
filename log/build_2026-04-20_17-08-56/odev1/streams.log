@@ -1,0 +1,38 @@
+[0.044s] Invoking command in '/home/esma/Desktop/odev1/build/odev1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/odev1 -- -j12 -l12
+[0.108s] [ 50%] Built target trajectory
+[0.116s] [ 75%] [32mBuilding CXX object CMakeFiles/auto.dir/src/auto.cpp.o[0m
+[1.665s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:[m[K In member function ‘[01m[Kvoid MAN1::[01;32m[KscanCallback[m[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[1.665s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:100:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdist_back[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.665s]   100 |     double [01;35m[Kdist_back[m[K = getMinRange(msg, M_PI / 2.0);
+[1.665s]       |            [01;35m[K^~~~~~~~~[m[K
+[1.666s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:105:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kreal_back[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.666s]   105 |     double [01;35m[Kreal_back[m[K = getMinRange(msg, M_PI);
+[1.666s]       |            [01;35m[K^~~~~~~~~[m[K
+[5.624s] [100%] [32m[1mLinking CXX executable auto[0m
+[5.873s] [100%] Built target auto
+[5.882s] Invoked command in '/home/esma/Desktop/odev1/build/odev1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/odev1 -- -j12 -l12
+[5.883s] Invoking command in '/home/esma/Desktop/odev1/build/odev1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/odev1
+[5.888s] -- Install configuration: ""
+[5.888s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/launch
+[5.888s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/launch/turtlebot4.launch
+[5.889s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/config
+[5.889s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/config/odev1.rviz
+[5.889s] -- Installing: /home/esma/Desktop/odev1/install/odev1/lib/odev1/auto
+[5.892s] -- Set non-toolchain portion of runtime path of "/home/esma/Desktop/odev1/install/odev1/lib/odev1/auto" to ""
+[5.892s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/lib/odev1/trajectory
+[5.892s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/ament_index/resource_index/package_run_dependencies/odev1
+[5.892s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/ament_index/resource_index/parent_prefix_path/odev1
+[5.893s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/environment/ament_prefix_path.sh
+[5.893s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/environment/ament_prefix_path.dsv
+[5.893s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/environment/path.sh
+[5.893s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/environment/path.dsv
+[5.893s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/local_setup.bash
+[5.893s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/local_setup.sh
+[5.894s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/local_setup.zsh
+[5.894s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/local_setup.dsv
+[5.894s] -- Installing: /home/esma/Desktop/odev1/install/odev1/share/odev1/package.dsv
+[5.894s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/ament_index/resource_index/packages/odev1
+[5.894s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/cmake/odev1Config.cmake
+[5.894s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/cmake/odev1Config-version.cmake
+[5.895s] -- Up-to-date: /home/esma/Desktop/odev1/install/odev1/share/odev1/package.xml
+[5.896s] Invoked command in '/home/esma/Desktop/odev1/build/odev1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/odev1

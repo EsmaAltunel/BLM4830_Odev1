@@ -1,0 +1,27 @@
+[0.036s] Invoking command in '/home/esma/Desktop/odev1/build/odev1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/odev1 -- -j12 -l12
+[0.081s] [ 50%] Built target trajectory
+[0.097s] [ 75%] [32mBuilding CXX object CMakeFiles/auto.dir/src/auto.cpp.o[0m
+[1.615s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:[m[K In member function ‘[01m[Kvoid MAN1::[01;32m[KscanCallback[m[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[1.615s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:106:37:[m[K [01;31m[Kerror: [m[K‘[01m[Kcite[m[K’ was not declared in this scope
+[1.615s]   106 |        double safe_distance = 0.5; [[01;31m[Kcite[m[K: 20]
+[1.615s]       |                                     [01;31m[K^~~~[m[K
+[1.615s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:106:41:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ before ‘[01m[K:[m[K’ token
+[1.615s]   106 |        double safe_distance = 0.5; [cite[01;31m[K:[m[K 20]
+[1.616s]       |                                         [01;31m[K^[m[K
+[1.616s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:106:41:[m[K [01;31m[Kerror: [m[Kexpected identifier before ‘[01m[K:[m[K’ token
+[1.616s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:[m[K In lambda function:
+[1.616s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:111:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[Kgeometry_msgs[m[K’
+[1.616s]   111 |         [01;31m[Kgeometry_msgs[m[K::msg::TwistStamped cmd;
+[1.616s]       |         [01;31m[K^~~~~~~~~~~~~[m[K
+[1.616s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:[m[K In member function ‘[01m[Kvoid MAN1::[01;32m[KscanCallback[m[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[1.616s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:111:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kgeometry_msgs[m[K’
+[1.619s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:112:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd[m[K’ was not declared in this scope
+[1.619s]   112 |         [01;31m[Kcmd[m[K.header.stamp = current_time;
+[1.619s]       |         [01;31m[K^~~[m[K
+[1.620s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:103:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdist_back[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.620s]   103 |        double [01;35m[Kdist_back[m[K  = getMinRange(msg, M_PI);            // Tam Arka (180 derece)
+[1.620s]       |               [01;35m[K^~~~~~~~~[m[K
+[3.049s] gmake[2]: *** [CMakeFiles/auto.dir/build.make:76: CMakeFiles/auto.dir/src/auto.cpp.o] Error 1
+[3.050s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/auto.dir/all] Error 2
+[3.050s] gmake: *** [Makefile:146: all] Error 2
+[3.052s] Invoked command in '/home/esma/Desktop/odev1/build/odev1' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/odev1 -- -j12 -l12

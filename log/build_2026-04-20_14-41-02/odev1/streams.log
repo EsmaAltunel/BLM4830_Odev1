@@ -1,0 +1,20 @@
+[0.036s] Invoking command in '/home/esma/Desktop/odev1/build/odev1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/odev1 -- -j12 -l12
+[0.095s] [ 50%] Built target trajectory
+[0.108s] [ 75%] [32mBuilding CXX object CMakeFiles/auto.dir/src/auto.cpp.o[0m
+[1.731s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[1.731s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[1.731s]                  from [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:1[m[K:
+[1.731s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:128:9:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kdo[m[K’
+[1.731s]   128 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "0deg: %.2f | 90deg: %.2f | -90deg: %.2f | 180deg: %.2f",
+[1.731s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[1.731s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:128:9:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kwhile[m[K’
+[1.732s]   128 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "0deg: %.2f | 90deg: %.2f | -90deg: %.2f | 180deg: %.2f",
+[1.732s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[1.754s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:[m[K In member function ‘[01m[Kvoid MAN1::[01;32m[KscanCallback[m[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[1.755s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:101:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdist_back[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.755s]   101 |        double [01;35m[Kdist_back[m[K  = getMinRange(msg, M_PI);
+[1.755s]       |               [01;35m[K^~~~~~~~~[m[K
+[3.240s] gmake[2]: *** [CMakeFiles/auto.dir/build.make:76: CMakeFiles/auto.dir/src/auto.cpp.o] Error 1
+[3.240s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/auto.dir/all] Error 2
+[3.240s] gmake: *** [Makefile:146: all] Error 2
+[3.242s] Invoked command in '/home/esma/Desktop/odev1/build/odev1' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/odev1 -- -j12 -l12

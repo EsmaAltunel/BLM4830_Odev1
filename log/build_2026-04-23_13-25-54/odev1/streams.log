@@ -1,0 +1,40 @@
+[0.032s] Invoking command in '/home/esma/Desktop/odev1/build/odev1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/odev1 -- -j12 -l12
+[0.057s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.278s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.314s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.323s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.337s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.358s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.410s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.412s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.484s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.569s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.581s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.613s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.639s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[0.660s] -- Found tf2: 0.36.19 (/opt/ros/jazzy/share/tf2/cmake)
+[0.664s] -- Found tf2_ros: 0.36.19 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[0.759s] -- Found tf2_geometry_msgs: 0.36.19 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[0.764s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[0.764s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.769s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.848s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.848s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/esma/Desktop/odev1/odev1/include>;/home/esma/Desktop/odev1/odev1/<INSTALL_INTERFACE:include/odev1>
+[0.848s] -- Configured cppcheck exclude dirs and/or files: 
+[0.850s] -- Added test 'lint_cmake' to check CMake code style
+[0.853s] -- Added test 'uncrustify' to check C / C++ code style
+[0.853s] -- Configured uncrustify additional arguments: 
+[0.853s] -- Added test 'xmllint' to check XML markup files
+[0.854s] -- Configuring done (0.8s)
+[0.873s] -- Generating done (0.0s)
+[0.878s] -- Build files have been written to: /home/esma/Desktop/odev1/build/odev1
+[0.917s] [ 25%] [32mBuilding CXX object CMakeFiles/auto.dir/src/auto.cpp.o[0m
+[0.919s] [ 75%] Built target trajectory
+[2.338s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:[m[K In constructor ‘[01m[KMAN1::[01;32m[KMAN1[m[K()[m[K’:
+[2.338s] [01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:49:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_sub_[m[K’ was not declared in this scope
+[2.338s]    49 |         [01;31m[Kodom_sub_[m[K = this->create_subscription<nav_msgs::msg::Odometry>(
+[2.338s]       |         [01;31m[K^~~~~~~~~[m[K
+[4.163s] gmake[2]: *** [CMakeFiles/auto.dir/build.make:76: CMakeFiles/auto.dir/src/auto.cpp.o] Error 1
+[4.163s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/auto.dir/all] Error 2
+[4.163s] gmake: *** [Makefile:146: all] Error 2
+[4.165s] Invoked command in '/home/esma/Desktop/odev1/build/odev1' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/odev1 -- -j12 -l12

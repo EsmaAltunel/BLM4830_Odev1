@@ -1,0 +1,7 @@
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:[m[K In constructor ‘[01m[KMAN1::[01;32m[KMAN1[m[K()[m[K’:
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:49:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_sub_[m[K’ was not declared in this scope
+   49 |         [01;31m[Kodom_sub_[m[K = this->create_subscription<nav_msgs::msg::Odometry>(
+      |         [01;31m[K^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/auto.dir/build.make:76: CMakeFiles/auto.dir/src/auto.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/auto.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

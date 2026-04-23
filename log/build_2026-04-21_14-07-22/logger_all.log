@@ -1,0 +1,692 @@
+[0.119s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.119s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7a77724b51f0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7a77725d8ef0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7a77725d8ef0>>, mixin_verb=('build',))
+[0.167s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.167s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.167s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.167s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.167s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.167s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.167s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/esma/Desktop/odev1'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(odev1) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(odev1) by extension 'ignore'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(odev1) by extension 'ignore_ament_install'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(odev1) by extensions ['colcon_pkg']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(odev1) by extension 'colcon_pkg'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(odev1) by extensions ['colcon_meta']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(odev1) by extension 'colcon_meta'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(odev1) by extensions ['ros']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(odev1) by extension 'ros'
+[0.204s] DEBUG:colcon.colcon_core.package_identification:Package 'odev1' with type 'ros.ament_cmake' and name 'odev1'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extension 'ros'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extensions ['cmake', 'python']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extension 'cmake'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extension 'python'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4) by extension 'python_setup_py'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_description) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_description) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_description) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_description) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_description) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_description) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_description) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_description) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_description) by extension 'ros'
+[0.207s] DEBUG:colcon.colcon_core.package_identification:Package 'turtlebot4/turtlebot4_description' with type 'ros.ament_cmake' and name 'turtlebot4_description'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_msgs) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_msgs) by extension 'ignore_ament_install'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_msgs) by extensions ['colcon_pkg']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_msgs) by extension 'colcon_pkg'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_msgs) by extensions ['colcon_meta']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_msgs) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_msgs) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_msgs) by extension 'ros'
+[0.208s] DEBUG:colcon.colcon_core.package_identification:Package 'turtlebot4/turtlebot4_msgs' with type 'ros.ament_cmake' and name 'turtlebot4_msgs'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_navigation) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_navigation) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_navigation) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_navigation) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_navigation) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_navigation) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_navigation) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_navigation) by extension 'ros'
+[0.209s] DEBUG:colcon.colcon_core.package_identification:Package 'turtlebot4/turtlebot4_navigation' with type 'ros.ament_cmake' and name 'turtlebot4_navigation'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_node) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_node) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_node) by extension 'ignore_ament_install'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_node) by extensions ['colcon_pkg']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_node) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_node) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_node) by extension 'colcon_meta'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_node) by extensions ['ros']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4/turtlebot4_node) by extension 'ros'
+[0.211s] DEBUG:colcon.colcon_core.package_identification:Package 'turtlebot4/turtlebot4_node' with type 'ros.ament_cmake' and name 'turtlebot4_node'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extension 'ros'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extensions ['cmake', 'python']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extension 'cmake'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extension 'python'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extensions ['python_setup_py']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator) by extension 'python_setup_py'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_bringup) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_bringup) by extension 'ignore_ament_install'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_bringup) by extensions ['colcon_pkg']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_bringup) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_bringup) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_bringup) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_bringup) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_bringup) by extension 'ros'
+[0.213s] DEBUG:colcon.colcon_core.package_identification:Package 'turtlebot4_simulator/turtlebot4_gz_bringup' with type 'ros.ament_cmake' and name 'turtlebot4_gz_bringup'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_gui_plugins) by extensions ['ignore', 'ignore_ament_install']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_gui_plugins) by extension 'ignore'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_gui_plugins) by extension 'ignore_ament_install'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_gui_plugins) by extensions ['colcon_pkg']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_gui_plugins) by extension 'colcon_pkg'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_gui_plugins) by extensions ['colcon_meta']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_gui_plugins) by extension 'colcon_meta'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_gui_plugins) by extensions ['ros']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_gui_plugins) by extension 'ros'
+[0.215s] DEBUG:colcon.colcon_core.package_identification:Package 'turtlebot4_simulator/turtlebot4_gz_gui_plugins' with type 'ros.ament_cmake' and name 'turtlebot4_gz_gui_plugins'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_toolbox) by extensions ['ignore', 'ignore_ament_install']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_toolbox) by extension 'ignore'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_toolbox) by extension 'ignore_ament_install'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_toolbox) by extensions ['colcon_pkg']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_toolbox) by extension 'colcon_pkg'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_toolbox) by extensions ['colcon_meta']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_toolbox) by extension 'colcon_meta'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_toolbox) by extensions ['ros']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_gz_toolbox) by extension 'ros'
+[0.216s] DEBUG:colcon.colcon_core.package_identification:Package 'turtlebot4_simulator/turtlebot4_gz_toolbox' with type 'ros.ament_cmake' and name 'turtlebot4_gz_toolbox'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_simulator) by extensions ['ignore', 'ignore_ament_install']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_simulator) by extension 'ignore'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_simulator) by extension 'ignore_ament_install'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_simulator) by extensions ['colcon_pkg']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_simulator) by extension 'colcon_pkg'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_simulator) by extensions ['colcon_meta']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_simulator) by extension 'colcon_meta'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_simulator) by extensions ['ros']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(turtlebot4_simulator/turtlebot4_simulator) by extension 'ros'
+[0.217s] DEBUG:colcon.colcon_core.package_identification:Package 'turtlebot4_simulator/turtlebot4_simulator' with type 'ros.ament_cmake' and name 'turtlebot4_simulator'
+[0.218s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.218s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.218s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.218s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.218s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.245s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 9 installed packages in /home/esma/Desktop/odev1/install
+[0.247s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 440 installed packages in /opt/ros/jazzy
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.303s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'turtlebot4_description' is in: /opt/ros/jazzy, /home/esma/Desktop/odev1/install/turtlebot4_description
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding turtlebot4_description
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.304s] Level 5:colcon.colcon_core.verb:set package 'odev1' build argument 'cmake_args' from command line to 'None'
+[0.304s] Level 5:colcon.colcon_core.verb:set package 'odev1' build argument 'cmake_target' from command line to 'None'
+[0.304s] Level 5:colcon.colcon_core.verb:set package 'odev1' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.304s] Level 5:colcon.colcon_core.verb:set package 'odev1' build argument 'cmake_clean_cache' from command line to 'False'
+[0.304s] Level 5:colcon.colcon_core.verb:set package 'odev1' build argument 'cmake_clean_first' from command line to 'False'
+[0.304s] Level 5:colcon.colcon_core.verb:set package 'odev1' build argument 'cmake_force_configure' from command line to 'False'
+[0.304s] Level 5:colcon.colcon_core.verb:set package 'odev1' build argument 'ament_cmake_args' from command line to 'None'
+[0.304s] Level 5:colcon.colcon_core.verb:set package 'odev1' build argument 'catkin_cmake_args' from command line to 'None'
+[0.304s] Level 5:colcon.colcon_core.verb:set package 'odev1' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.304s] DEBUG:colcon.colcon_core.verb:Building package 'odev1' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/esma/Desktop/odev1/build/odev1', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/esma/Desktop/odev1/install/odev1', 'merge_install': False, 'path': '/home/esma/Desktop/odev1/odev1', 'symlink_install': False, 'test_result_base': None}
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_description' build argument 'cmake_args' from command line to 'None'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_description' build argument 'cmake_target' from command line to 'None'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.305s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot4_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/esma/Desktop/odev1/build/turtlebot4_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/esma/Desktop/odev1/install/turtlebot4_description', 'merge_install': False, 'path': '/home/esma/Desktop/odev1/turtlebot4/turtlebot4_description', 'symlink_install': False, 'test_result_base': None}
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_gui_plugins' build argument 'cmake_args' from command line to 'None'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_gui_plugins' build argument 'cmake_target' from command line to 'None'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_gui_plugins' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_gui_plugins' build argument 'cmake_clean_cache' from command line to 'False'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_gui_plugins' build argument 'cmake_clean_first' from command line to 'False'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_gui_plugins' build argument 'cmake_force_configure' from command line to 'False'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_gui_plugins' build argument 'ament_cmake_args' from command line to 'None'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_gui_plugins' build argument 'catkin_cmake_args' from command line to 'None'
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_gui_plugins' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.305s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot4_gz_gui_plugins' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/esma/Desktop/odev1/build/turtlebot4_gz_gui_plugins', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins', 'merge_install': False, 'path': '/home/esma/Desktop/odev1/turtlebot4_simulator/turtlebot4_gz_gui_plugins', 'symlink_install': False, 'test_result_base': None}
+[0.305s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_msgs' build argument 'cmake_args' from command line to 'None'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_msgs' build argument 'cmake_target' from command line to 'None'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.306s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot4_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/esma/Desktop/odev1/build/turtlebot4_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/esma/Desktop/odev1/install/turtlebot4_msgs', 'merge_install': False, 'path': '/home/esma/Desktop/odev1/turtlebot4/turtlebot4_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_navigation' build argument 'cmake_args' from command line to 'None'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_navigation' build argument 'cmake_target' from command line to 'None'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.306s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot4_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/esma/Desktop/odev1/build/turtlebot4_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/esma/Desktop/odev1/install/turtlebot4_navigation', 'merge_install': False, 'path': '/home/esma/Desktop/odev1/turtlebot4/turtlebot4_navigation', 'symlink_install': False, 'test_result_base': None}
+[0.306s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_toolbox' build argument 'cmake_args' from command line to 'None'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_toolbox' build argument 'cmake_target' from command line to 'None'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_toolbox' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_toolbox' build argument 'cmake_clean_cache' from command line to 'False'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_toolbox' build argument 'cmake_clean_first' from command line to 'False'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_toolbox' build argument 'cmake_force_configure' from command line to 'False'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_toolbox' build argument 'ament_cmake_args' from command line to 'None'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_toolbox' build argument 'catkin_cmake_args' from command line to 'None'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_toolbox' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.307s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot4_gz_toolbox' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/esma/Desktop/odev1/build/turtlebot4_gz_toolbox', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox', 'merge_install': False, 'path': '/home/esma/Desktop/odev1/turtlebot4_simulator/turtlebot4_gz_toolbox', 'symlink_install': False, 'test_result_base': None}
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_node' build argument 'cmake_args' from command line to 'None'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_node' build argument 'cmake_target' from command line to 'None'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_node' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_node' build argument 'cmake_clean_cache' from command line to 'False'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_node' build argument 'cmake_clean_first' from command line to 'False'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_node' build argument 'cmake_force_configure' from command line to 'False'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_node' build argument 'ament_cmake_args' from command line to 'None'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_node' build argument 'catkin_cmake_args' from command line to 'None'
+[0.307s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_node' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.307s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot4_node' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/esma/Desktop/odev1/build/turtlebot4_node', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/esma/Desktop/odev1/install/turtlebot4_node', 'merge_install': False, 'path': '/home/esma/Desktop/odev1/turtlebot4/turtlebot4_node', 'symlink_install': False, 'test_result_base': None}
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_bringup' build argument 'cmake_args' from command line to 'None'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_bringup' build argument 'cmake_target' from command line to 'None'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_gz_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.308s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot4_gz_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/esma/Desktop/odev1/build/turtlebot4_gz_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup', 'merge_install': False, 'path': '/home/esma/Desktop/odev1/turtlebot4_simulator/turtlebot4_gz_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_simulator' build argument 'cmake_args' from command line to 'None'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_simulator' build argument 'cmake_target' from command line to 'None'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_simulator' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_simulator' build argument 'cmake_clean_cache' from command line to 'False'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_simulator' build argument 'cmake_clean_first' from command line to 'False'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_simulator' build argument 'cmake_force_configure' from command line to 'False'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_simulator' build argument 'ament_cmake_args' from command line to 'None'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_simulator' build argument 'catkin_cmake_args' from command line to 'None'
+[0.308s] Level 5:colcon.colcon_core.verb:set package 'turtlebot4_simulator' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.308s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot4_simulator' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/esma/Desktop/odev1/build/turtlebot4_simulator', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/esma/Desktop/odev1/install/turtlebot4_simulator', 'merge_install': False, 'path': '/home/esma/Desktop/odev1/turtlebot4_simulator/turtlebot4_simulator', 'symlink_install': False, 'test_result_base': None}
+[0.308s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.309s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.310s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/esma/Desktop/odev1/turtlebot4/turtlebot4_msgs' with build type 'ament_cmake'
+[0.311s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/esma/Desktop/odev1/turtlebot4/turtlebot4_msgs'
+[0.313s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.313s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.313s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.318s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/esma/Desktop/odev1/turtlebot4/turtlebot4_description' with build type 'ament_cmake'
+[0.318s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/esma/Desktop/odev1/turtlebot4/turtlebot4_description'
+[0.319s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.319s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.324s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/esma/Desktop/odev1/turtlebot4_simulator/turtlebot4_gz_gui_plugins' with build type 'ament_cmake'
+[0.324s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/esma/Desktop/odev1/turtlebot4_simulator/turtlebot4_gz_gui_plugins'
+[0.324s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.324s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.329s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/esma/Desktop/odev1/turtlebot4/turtlebot4_navigation' with build type 'ament_cmake'
+[0.330s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/esma/Desktop/odev1/turtlebot4/turtlebot4_navigation'
+[0.330s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.330s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.335s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/esma/Desktop/odev1/odev1' with build type 'ament_cmake'
+[0.335s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/esma/Desktop/odev1/odev1'
+[0.335s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.335s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.346s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_msgs -- -j12 -l12
+[0.350s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_description -- -j12 -l12
+[0.354s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_gz_gui_plugins': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_gz_gui_plugins -- -j12 -l12
+[0.356s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_navigation -- -j12 -l12
+[0.386s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/odev1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/odev1 -- -j12 -l12
+[0.424s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_description -- -j12 -l12
+[0.444s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_description
+[0.462s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_description)
+[0.470s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_description
+[0.472s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_description' for CMake module files
+[0.474s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_description' for CMake config files
+[0.474s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_description', 'cmake_prefix_path')
+[0.475s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/hook/cmake_prefix_path.ps1'
+[0.476s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/hook/cmake_prefix_path.dsv'
+[0.478s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/hook/cmake_prefix_path.sh'
+[0.480s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_description/bin'
+[0.481s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_description/lib/pkgconfig/turtlebot4_description.pc'
+[0.481s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_description/lib/python3.12/site-packages'
+[0.482s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_description/bin'
+[0.483s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/package.ps1'
+[0.486s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/package.dsv'
+[0.488s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/package.sh'
+[0.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/package.bash'
+[0.491s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/package.zsh'
+[0.493s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_description/share/colcon-core/packages/turtlebot4_description)
+[0.494s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_description)
+[0.495s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_description' for CMake module files
+[0.496s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_description' for CMake config files
+[0.497s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_description', 'cmake_prefix_path')
+[0.497s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/hook/cmake_prefix_path.ps1'
+[0.498s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/hook/cmake_prefix_path.dsv'
+[0.499s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/hook/cmake_prefix_path.sh'
+[0.500s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_description/bin'
+[0.501s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_description/lib/pkgconfig/turtlebot4_description.pc'
+[0.501s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_description/lib/python3.12/site-packages'
+[0.502s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_description/bin'
+[0.503s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/package.ps1'
+[0.505s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/package.dsv'
+[0.506s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/package.sh'
+[0.507s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/package.bash'
+[0.508s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_description/share/turtlebot4_description/package.zsh'
+[0.509s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_description/share/colcon-core/packages/turtlebot4_description)
+[0.516s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/odev1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/odev1 -- -j12 -l12
+[0.517s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/odev1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/odev1
+[0.539s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(odev1)
+[0.539s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/odev1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/odev1
+[0.540s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1' for CMake module files
+[0.541s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1' for CMake config files
+[0.542s] Level 1:colcon.colcon_core.shell:create_environment_hook('odev1', 'cmake_prefix_path')
+[0.542s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/odev1/share/odev1/hook/cmake_prefix_path.ps1'
+[0.543s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/odev1/share/odev1/hook/cmake_prefix_path.dsv'
+[0.544s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/odev1/share/odev1/hook/cmake_prefix_path.sh'
+[0.546s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1/lib'
+[0.546s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1/bin'
+[0.546s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1/lib/pkgconfig/odev1.pc'
+[0.547s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1/lib/python3.12/site-packages'
+[0.548s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1/bin'
+[0.548s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/odev1/share/odev1/package.ps1'
+[0.549s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/odev1/share/odev1/package.dsv'
+[0.550s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/odev1/share/odev1/package.sh'
+[0.551s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/odev1/share/odev1/package.bash'
+[0.552s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/odev1/share/odev1/package.zsh'
+[0.552s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/odev1/share/colcon-core/packages/odev1)
+[0.554s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(odev1)
+[0.554s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1' for CMake module files
+[0.555s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1' for CMake config files
+[0.556s] Level 1:colcon.colcon_core.shell:create_environment_hook('odev1', 'cmake_prefix_path')
+[0.556s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/odev1/share/odev1/hook/cmake_prefix_path.ps1'
+[0.557s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/odev1/share/odev1/hook/cmake_prefix_path.dsv'
+[0.558s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/odev1/share/odev1/hook/cmake_prefix_path.sh'
+[0.559s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1/lib'
+[0.559s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1/bin'
+[0.559s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1/lib/pkgconfig/odev1.pc'
+[0.559s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1/lib/python3.12/site-packages'
+[0.559s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/odev1/bin'
+[0.560s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/odev1/share/odev1/package.ps1'
+[0.560s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/odev1/share/odev1/package.dsv'
+[0.561s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/odev1/share/odev1/package.sh'
+[0.561s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/odev1/share/odev1/package.bash'
+[0.562s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/odev1/share/odev1/package.zsh'
+[0.562s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/odev1/share/colcon-core/packages/odev1)
+[0.564s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_gz_gui_plugins' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_gz_gui_plugins -- -j12 -l12
+[0.566s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_gz_gui_plugins': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_gz_gui_plugins
+[0.578s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_gz_gui_plugins)
+[0.579s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins' for CMake module files
+[0.581s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins' for CMake config files
+[0.582s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_gz_gui_plugins' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_gz_gui_plugins
+[0.582s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_gz_gui_plugins', 'cmake_prefix_path')
+[0.583s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/hook/cmake_prefix_path.ps1'
+[0.584s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/hook/cmake_prefix_path.dsv'
+[0.584s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/hook/cmake_prefix_path.sh'
+[0.586s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/bin'
+[0.586s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/lib/pkgconfig/turtlebot4_gz_gui_plugins.pc'
+[0.586s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/lib/python3.12/site-packages'
+[0.587s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/bin'
+[0.587s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/package.ps1'
+[0.589s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/package.dsv'
+[0.589s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/package.sh'
+[0.590s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/package.bash'
+[0.590s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/package.zsh'
+[0.590s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/colcon-core/packages/turtlebot4_gz_gui_plugins)
+[0.591s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_gz_gui_plugins)
+[0.591s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins' for CMake module files
+[0.592s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins' for CMake config files
+[0.592s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_gz_gui_plugins', 'cmake_prefix_path')
+[0.592s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/hook/cmake_prefix_path.ps1'
+[0.592s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/hook/cmake_prefix_path.dsv'
+[0.593s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/hook/cmake_prefix_path.sh'
+[0.593s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/bin'
+[0.593s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/lib/pkgconfig/turtlebot4_gz_gui_plugins.pc'
+[0.594s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/lib/python3.12/site-packages'
+[0.594s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/bin'
+[0.594s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/package.ps1'
+[0.595s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/package.dsv'
+[0.596s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/package.sh'
+[0.596s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/package.bash'
+[0.596s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/turtlebot4_gz_gui_plugins/package.zsh'
+[0.597s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins/share/colcon-core/packages/turtlebot4_gz_gui_plugins)
+[0.877s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_navigation -- -j12 -l12
+[0.879s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_navigation
+[0.888s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_msgs -- -j12 -l12
+[0.890s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_msgs
+[0.976s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_msgs)
+[0.976s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_msgs
+[0.976s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs' for CMake module files
+[0.978s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs' for CMake config files
+[0.979s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_msgs', 'cmake_prefix_path')
+[0.979s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/cmake_prefix_path.ps1'
+[0.980s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/cmake_prefix_path.dsv'
+[0.981s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/cmake_prefix_path.sh'
+[0.982s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib'
+[0.982s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_msgs', 'ld_library_path_lib')
+[0.982s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/ld_library_path_lib.ps1'
+[0.983s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/ld_library_path_lib.dsv'
+[0.984s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/ld_library_path_lib.sh'
+[0.984s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs/bin'
+[0.984s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/pkgconfig/turtlebot4_msgs.pc'
+[0.985s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages'
+[0.985s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_msgs', 'pythonpath')
+[0.985s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/pythonpath.ps1'
+[0.986s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/pythonpath.dsv'
+[0.987s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/pythonpath.sh'
+[0.988s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs/bin'
+[0.989s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/package.ps1'
+[0.990s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/package.dsv'
+[0.991s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/package.sh'
+[0.992s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/package.bash'
+[0.992s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/package.zsh'
+[0.992s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/colcon-core/packages/turtlebot4_msgs)
+[0.993s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_msgs)
+[0.993s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs' for CMake module files
+[0.994s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs' for CMake config files
+[0.994s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_msgs', 'cmake_prefix_path')
+[0.994s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/cmake_prefix_path.ps1'
+[0.995s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/cmake_prefix_path.dsv'
+[0.995s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/cmake_prefix_path.sh'
+[0.996s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib'
+[0.996s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_msgs', 'ld_library_path_lib')
+[0.996s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/ld_library_path_lib.ps1'
+[0.996s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/ld_library_path_lib.dsv'
+[0.997s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/ld_library_path_lib.sh'
+[0.997s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs/bin'
+[0.997s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/pkgconfig/turtlebot4_msgs.pc'
+[0.997s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages'
+[0.998s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_msgs', 'pythonpath')
+[0.998s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/pythonpath.ps1'
+[0.998s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/pythonpath.dsv'
+[0.999s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/hook/pythonpath.sh'
+[0.999s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_msgs/bin'
+[1.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/package.ps1'
+[1.000s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/package.dsv'
+[1.001s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/package.sh'
+[1.001s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/package.bash'
+[1.002s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/turtlebot4_msgs/package.zsh'
+[1.002s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_msgs/share/colcon-core/packages/turtlebot4_msgs)
+[1.003s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/esma/Desktop/odev1/turtlebot4_simulator/turtlebot4_gz_toolbox' with build type 'ament_cmake'
+[1.003s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/esma/Desktop/odev1/turtlebot4_simulator/turtlebot4_gz_toolbox'
+[1.003s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.003s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.009s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/esma/Desktop/odev1/turtlebot4/turtlebot4_node' with build type 'ament_cmake'
+[1.009s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/esma/Desktop/odev1/turtlebot4/turtlebot4_node'
+[1.009s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.009s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.023s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_navigation)
+[1.024s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation' for CMake module files
+[1.026s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_gz_toolbox': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_gz_toolbox -- -j12 -l12
+[1.026s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation' for CMake config files
+[1.026s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_navigation
+[1.027s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_navigation', 'cmake_prefix_path')
+[1.028s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/hook/cmake_prefix_path.ps1'
+[1.029s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/hook/cmake_prefix_path.dsv'
+[1.029s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/hook/cmake_prefix_path.sh'
+[1.030s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib'
+[1.030s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation/bin'
+[1.030s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib/pkgconfig/turtlebot4_navigation.pc'
+[1.031s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib/python3.12/site-packages'
+[1.031s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_navigation', 'pythonpath')
+[1.032s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/hook/pythonpath.ps1'
+[1.032s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/hook/pythonpath.dsv'
+[1.032s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/hook/pythonpath.sh'
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation/bin'
+[1.034s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/package.ps1'
+[1.034s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/package.dsv'
+[1.035s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/package.sh'
+[1.035s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/package.bash'
+[1.035s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/package.zsh'
+[1.036s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/colcon-core/packages/turtlebot4_navigation)
+[1.036s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_navigation)
+[1.036s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation' for CMake module files
+[1.037s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation' for CMake config files
+[1.037s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_navigation', 'cmake_prefix_path')
+[1.037s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/hook/cmake_prefix_path.ps1'
+[1.038s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/hook/cmake_prefix_path.dsv'
+[1.038s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/hook/cmake_prefix_path.sh'
+[1.039s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib'
+[1.039s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation/bin'
+[1.039s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib/pkgconfig/turtlebot4_navigation.pc'
+[1.039s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib/python3.12/site-packages'
+[1.039s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_navigation', 'pythonpath')
+[1.039s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/hook/pythonpath.ps1'
+[1.040s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/hook/pythonpath.dsv'
+[1.040s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/hook/pythonpath.sh'
+[1.041s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_navigation/bin'
+[1.041s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/package.ps1'
+[1.042s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/package.dsv'
+[1.042s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/package.sh'
+[1.043s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/package.bash'
+[1.043s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/turtlebot4_navigation/package.zsh'
+[1.043s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_navigation/share/colcon-core/packages/turtlebot4_navigation)
+[1.048s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_node': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_node -- -j12 -l12
+[1.168s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_gz_toolbox' returned '0': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_gz_toolbox -- -j12 -l12
+[1.170s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_gz_toolbox': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_gz_toolbox
+[1.183s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_gz_toolbox)
+[1.183s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox' for CMake module files
+[1.184s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_gz_toolbox' returned '0': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_gz_toolbox
+[1.184s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox' for CMake config files
+[1.184s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_gz_toolbox', 'cmake_prefix_path')
+[1.184s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/hook/cmake_prefix_path.ps1'
+[1.185s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/hook/cmake_prefix_path.dsv'
+[1.185s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/hook/cmake_prefix_path.sh'
+[1.186s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/lib'
+[1.186s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/bin'
+[1.186s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/lib/pkgconfig/turtlebot4_gz_toolbox.pc'
+[1.187s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/lib/python3.12/site-packages'
+[1.187s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/bin'
+[1.187s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/package.ps1'
+[1.188s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/package.dsv'
+[1.188s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/package.sh'
+[1.189s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/package.bash'
+[1.189s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/package.zsh'
+[1.189s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/colcon-core/packages/turtlebot4_gz_toolbox)
+[1.190s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_gz_toolbox)
+[1.190s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox' for CMake module files
+[1.191s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox' for CMake config files
+[1.191s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_gz_toolbox', 'cmake_prefix_path')
+[1.191s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/hook/cmake_prefix_path.ps1'
+[1.191s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/hook/cmake_prefix_path.dsv'
+[1.192s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/hook/cmake_prefix_path.sh'
+[1.192s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/lib'
+[1.192s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/bin'
+[1.192s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/lib/pkgconfig/turtlebot4_gz_toolbox.pc'
+[1.193s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/lib/python3.12/site-packages'
+[1.193s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/bin'
+[1.193s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/package.ps1'
+[1.194s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/package.dsv'
+[1.194s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/package.sh'
+[1.195s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/package.bash'
+[1.195s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/turtlebot4_gz_toolbox/package.zsh'
+[1.196s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox/share/colcon-core/packages/turtlebot4_gz_toolbox)
+[1.203s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_node' returned '0': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_node -- -j12 -l12
+[1.205s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_node': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_node
+[1.221s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_node)
+[1.221s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node' for CMake module files
+[1.222s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_node' returned '0': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/esma/Desktop/odev1/install/turtlebot4_msgs/lib/python3.12/site-packages:/home/esma/Desktop/odev1/install/turtlebot4_navigation/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_node
+[1.222s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node' for CMake config files
+[1.222s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_node', 'cmake_prefix_path')
+[1.223s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/hook/cmake_prefix_path.ps1'
+[1.223s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/hook/cmake_prefix_path.dsv'
+[1.224s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/hook/cmake_prefix_path.sh'
+[1.224s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node/lib'
+[1.224s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node/bin'
+[1.224s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node/lib/pkgconfig/turtlebot4_node.pc'
+[1.225s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node/lib/python3.12/site-packages'
+[1.225s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node/bin'
+[1.225s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/package.ps1'
+[1.226s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/package.dsv'
+[1.226s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/package.sh'
+[1.227s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/package.bash'
+[1.227s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/package.zsh'
+[1.227s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_node/share/colcon-core/packages/turtlebot4_node)
+[1.228s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_node)
+[1.228s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node' for CMake module files
+[1.228s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node' for CMake config files
+[1.229s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_node', 'cmake_prefix_path')
+[1.229s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/hook/cmake_prefix_path.ps1'
+[1.229s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/hook/cmake_prefix_path.dsv'
+[1.230s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/hook/cmake_prefix_path.sh'
+[1.230s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node/lib'
+[1.230s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node/bin'
+[1.230s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node/lib/pkgconfig/turtlebot4_node.pc'
+[1.231s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node/lib/python3.12/site-packages'
+[1.231s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_node/bin'
+[1.231s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/package.ps1'
+[1.232s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/package.dsv'
+[1.232s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/package.sh'
+[1.233s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/package.bash'
+[1.233s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_node/share/turtlebot4_node/package.zsh'
+[1.233s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_node/share/colcon-core/packages/turtlebot4_node)
+[1.234s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/esma/Desktop/odev1/turtlebot4_simulator/turtlebot4_gz_bringup' with build type 'ament_cmake'
+[1.234s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/esma/Desktop/odev1/turtlebot4_simulator/turtlebot4_gz_bringup'
+[1.234s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.234s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.257s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_gz_bringup': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_gz_bringup -- -j12 -l12
+[1.314s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_gz_bringup' returned '0': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_gz_bringup -- -j12 -l12
+[1.316s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_gz_bringup': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_gz_bringup
+[1.330s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_gz_bringup)
+[1.330s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup' for CMake module files
+[1.331s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_gz_bringup' returned '0': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_gz_bringup
+[1.332s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup' for CMake config files
+[1.333s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_gz_bringup', 'cmake_prefix_path')
+[1.333s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/hook/cmake_prefix_path.ps1'
+[1.334s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/hook/cmake_prefix_path.dsv'
+[1.334s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/hook/cmake_prefix_path.sh'
+[1.335s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/bin'
+[1.335s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/lib/pkgconfig/turtlebot4_gz_bringup.pc'
+[1.335s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/lib/python3.12/site-packages'
+[1.336s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/bin'
+[1.336s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/package.ps1'
+[1.336s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/package.dsv'
+[1.337s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/package.sh'
+[1.337s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/package.bash'
+[1.338s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/package.zsh'
+[1.338s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/colcon-core/packages/turtlebot4_gz_bringup)
+[1.339s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_gz_bringup)
+[1.339s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup' for CMake module files
+[1.339s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup' for CMake config files
+[1.340s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_gz_bringup', 'cmake_prefix_path')
+[1.340s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/hook/cmake_prefix_path.ps1'
+[1.340s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/hook/cmake_prefix_path.dsv'
+[1.341s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/hook/cmake_prefix_path.sh'
+[1.341s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/bin'
+[1.341s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/lib/pkgconfig/turtlebot4_gz_bringup.pc'
+[1.341s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/lib/python3.12/site-packages'
+[1.342s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/bin'
+[1.342s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/package.ps1'
+[1.343s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/package.dsv'
+[1.343s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/package.sh'
+[1.344s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/package.bash'
+[1.344s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/turtlebot4_gz_bringup/package.zsh'
+[1.345s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup/share/colcon-core/packages/turtlebot4_gz_bringup)
+[1.345s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/esma/Desktop/odev1/turtlebot4_simulator/turtlebot4_simulator' with build type 'ament_cmake'
+[1.345s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/esma/Desktop/odev1/turtlebot4_simulator/turtlebot4_simulator'
+[1.345s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.345s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.369s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_simulator': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_simulator -- -j12 -l12
+[1.425s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_simulator' returned '0': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/esma/Desktop/odev1/build/turtlebot4_simulator -- -j12 -l12
+[1.427s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/esma/Desktop/odev1/build/turtlebot4_simulator': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_simulator
+[1.439s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_simulator)
+[1.439s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_simulator' for CMake module files
+[1.441s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/esma/Desktop/odev1/build/turtlebot4_simulator' returned '0': CMAKE_PREFIX_PATH=/home/esma/Desktop/odev1/install/turtlebot4_gz_bringup:/home/esma/Desktop/odev1/install/turtlebot4_node:/home/esma/Desktop/odev1/install/turtlebot4_gz_toolbox:/home/esma/Desktop/odev1/install/turtlebot4_navigation:/home/esma/Desktop/odev1/install/turtlebot4_msgs:/home/esma/Desktop/odev1/install/turtlebot4_gz_gui_plugins:/home/esma/Desktop/odev1/install/turtlebot4_description:/home/esma/Desktop/odev1/install/turtlebot4_simulator:/home/esma/Desktop/odev1/install/odev1:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/esma/Desktop/odev1/build/turtlebot4_simulator
+[1.441s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_simulator' for CMake config files
+[1.441s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_simulator', 'cmake_prefix_path')
+[1.442s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/hook/cmake_prefix_path.ps1'
+[1.443s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/hook/cmake_prefix_path.dsv'
+[1.443s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/hook/cmake_prefix_path.sh'
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_simulator/bin'
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_simulator/lib/pkgconfig/turtlebot4_simulator.pc'
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_simulator/lib/python3.12/site-packages'
+[1.445s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_simulator/bin'
+[1.445s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/package.ps1'
+[1.446s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/package.dsv'
+[1.446s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/package.sh'
+[1.447s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/package.bash'
+[1.447s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/package.zsh'
+[1.448s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/colcon-core/packages/turtlebot4_simulator)
+[1.448s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot4_simulator)
+[1.449s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_simulator' for CMake module files
+[1.449s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_simulator' for CMake config files
+[1.449s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot4_simulator', 'cmake_prefix_path')
+[1.450s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/hook/cmake_prefix_path.ps1'
+[1.450s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/hook/cmake_prefix_path.dsv'
+[1.451s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/hook/cmake_prefix_path.sh'
+[1.451s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_simulator/bin'
+[1.451s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_simulator/lib/pkgconfig/turtlebot4_simulator.pc'
+[1.452s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_simulator/lib/python3.12/site-packages'
+[1.452s] Level 1:colcon.colcon_core.environment:checking '/home/esma/Desktop/odev1/install/turtlebot4_simulator/bin'
+[1.453s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/package.ps1'
+[1.453s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/package.dsv'
+[1.454s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/package.sh'
+[1.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/package.bash'
+[1.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/turtlebot4_simulator/package.zsh'
+[1.455s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/esma/Desktop/odev1/install/turtlebot4_simulator/share/colcon-core/packages/turtlebot4_simulator)
+[1.456s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.456s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.456s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.456s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.465s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.466s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.466s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.484s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.484s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/esma/Desktop/odev1/install/local_setup.ps1'
+[1.485s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/esma/Desktop/odev1/install/_local_setup_util_ps1.py'
+[1.488s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/esma/Desktop/odev1/install/setup.ps1'
+[1.489s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/esma/Desktop/odev1/install/local_setup.sh'
+[1.490s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/esma/Desktop/odev1/install/_local_setup_util_sh.py'
+[1.490s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/esma/Desktop/odev1/install/setup.sh'
+[1.492s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/esma/Desktop/odev1/install/local_setup.bash'
+[1.492s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/esma/Desktop/odev1/install/setup.bash'
+[1.494s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/esma/Desktop/odev1/install/local_setup.zsh'
+[1.494s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/esma/Desktop/odev1/install/setup.zsh'

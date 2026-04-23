@@ -1,0 +1,11 @@
+/home/esma/Desktop/odev1/build/odev1/CMakeFiles/uninstall.dir
+/home/esma/Desktop/odev1/build/odev1/CMakeFiles/odev1_uninstall.dir
+/home/esma/Desktop/odev1/build/odev1/CMakeFiles/auto.dir
+/home/esma/Desktop/odev1/build/odev1/CMakeFiles/trajectory.dir
+/home/esma/Desktop/odev1/build/odev1/CMakeFiles/test.dir
+/home/esma/Desktop/odev1/build/odev1/CMakeFiles/edit_cache.dir
+/home/esma/Desktop/odev1/build/odev1/CMakeFiles/rebuild_cache.dir
+/home/esma/Desktop/odev1/build/odev1/CMakeFiles/list_install_components.dir
+/home/esma/Desktop/odev1/build/odev1/CMakeFiles/install.dir
+/home/esma/Desktop/odev1/build/odev1/CMakeFiles/install/local.dir
+/home/esma/Desktop/odev1/build/odev1/CMakeFiles/install/strip.dir

@@ -1,0 +1,9 @@
+/home/esma/Desktop/odev1/build/turtlebot4_simulator/CMakeFiles/uninstall.dir
+/home/esma/Desktop/odev1/build/turtlebot4_simulator/CMakeFiles/turtlebot4_simulator_uninstall.dir
+/home/esma/Desktop/odev1/build/turtlebot4_simulator/CMakeFiles/test.dir
+/home/esma/Desktop/odev1/build/turtlebot4_simulator/CMakeFiles/edit_cache.dir
+/home/esma/Desktop/odev1/build/turtlebot4_simulator/CMakeFiles/rebuild_cache.dir
+/home/esma/Desktop/odev1/build/turtlebot4_simulator/CMakeFiles/list_install_components.dir
+/home/esma/Desktop/odev1/build/turtlebot4_simulator/CMakeFiles/install.dir
+/home/esma/Desktop/odev1/build/turtlebot4_simulator/CMakeFiles/install/local.dir
+/home/esma/Desktop/odev1/build/turtlebot4_simulator/CMakeFiles/install/strip.dir

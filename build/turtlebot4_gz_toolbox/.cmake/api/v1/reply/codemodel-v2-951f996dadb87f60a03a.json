@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-cbbe5b8aa553bb5c1a04.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "turtlebot4_gz_toolbox",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "turtlebot4_gz_hmi_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-turtlebot4_gz_hmi_node-ff7de4eac94a13f00e6d.json",
+					"name" : "turtlebot4_gz_hmi_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "turtlebot4_gz_toolbox_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-turtlebot4_gz_toolbox_lib-9a0574b8cc07d93d71af.json",
+					"name" : "turtlebot4_gz_toolbox_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "turtlebot4_gz_toolbox_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-turtlebot4_gz_toolbox_uninstall-21a42de4574ec75c94db.json",
+					"name" : "turtlebot4_gz_toolbox_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-2f353ea1ccb8871d7231.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/esma/Desktop/odev1/build/turtlebot4_gz_toolbox",
+		"source" : "/home/esma/Desktop/odev1/turtlebot4_simulator/turtlebot4_gz_toolbox"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

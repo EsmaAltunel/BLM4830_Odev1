@@ -1,0 +1,31 @@
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:[m[K In member function ‘[01m[Kvoid MAN1::[01;32m[KscanCallback[m[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:148:8:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kdouble target_linear[m[K’
+  148 | double [01;31m[Ktarget_linear[m[K = 0.0;
+      |        [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:117:12:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble target_linear[m[K’ previously declared here
+  117 |     double [01;36m[Ktarget_linear[m[K = 0.3;  // Maksimum hızımızı 0.3'e çıkardık (2 kat hız)
+      |            [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:149:8:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kdouble target_angular[m[K’
+  149 | double [01;31m[Ktarget_angular[m[K = 0.0;
+      |        [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:118:12:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble target_angular[m[K’ previously declared here
+  118 |     double [01;36m[Ktarget_angular[m[K = 0.0;
+      |            [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:152:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kelse[m[K’ without a previous ‘[01m[Kif[m[K’
+  152 | [01;31m[Kelse[m[K {
+      | [01;31m[K^~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:101:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdist_back[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  101 |     double [01;35m[Kdist_back[m[K = getMinRange(msg, M_PI / 2.0);
+      |            [01;35m[K^~~~~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:106:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kreal_back[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  106 |     double [01;35m[Kreal_back[m[K = getMinRange(msg, M_PI);
+      |            [01;35m[K^~~~~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:113:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ksafe_f[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  113 |     double [01;35m[Ksafe_f[m[K = 0.35; // Varile biraz daha yaklaşmasına izin ver
+      |            [01;35m[K^~~~~~[m[K
+[01m[K/home/esma/Desktop/odev1/odev1/src/auto.cpp:114:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kside_limit[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  114 |     double [01;35m[Kside_limit[m[K = 0.22;
+      |            [01;35m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/auto.dir/build.make:76: CMakeFiles/auto.dir/src/auto.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/auto.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
